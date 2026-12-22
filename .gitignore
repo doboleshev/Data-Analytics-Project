@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/clean/
+db/*.db
+output/charts/
+output/reports/
+output/dashboard.html
